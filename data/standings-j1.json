@@ -1,19 +1,19 @@
 {
   "source": "https://www.jleague.jp/standings/j1/",
-  "asOf": "第16節終了時点",
+  "asOf": "第17節終了時点",
   "table": [
     {
       "rank": 1,
       "name": "ＦＣ東京",
-      "points": 37,
-      "played": 16,
+      "points": 38,
+      "played": 17,
       "won": 11,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 1,
-      "gf": 38,
-      "ga": 10,
+      "gf": 39,
+      "ga": 11,
       "gd": 28,
-      "form": "WWWWD"
+      "form": "WWWDD"
     },
     {
       "rank": 2,
@@ -30,6 +30,19 @@
     },
     {
       "rank": 3,
+      "name": "ＦＣ町田ゼルビア",
+      "points": 33,
+      "played": 16,
+      "won": 9,
+      "drawn": 6,
+      "lost": 1,
+      "gf": 34,
+      "ga": 11,
+      "gd": 23,
+      "form": "DDDDW"
+    },
+    {
+      "rank": 4,
       "name": "サンフレッチェ広島",
       "points": 32,
       "played": 17,
@@ -40,19 +53,6 @@
       "ga": 17,
       "gd": 20,
       "form": "WDDDL"
-    },
-    {
-      "rank": 4,
-      "name": "ＦＣ町田ゼルビア",
-      "points": 30,
-      "played": 15,
-      "won": 8,
-      "drawn": 6,
-      "lost": 1,
-      "gf": 30,
-      "ga": 10,
-      "gd": 20,
-      "form": "WDDDD"
     },
     {
       "rank": 5,
@@ -71,27 +71,27 @@
       "rank": 6,
       "name": "川崎フロンターレ",
       "points": 28,
-      "played": 16,
+      "played": 17,
       "won": 8,
       "drawn": 4,
-      "lost": 4,
-      "gf": 31,
-      "ga": 25,
-      "gd": 6,
-      "form": "WLLWW"
+      "lost": 5,
+      "gf": 32,
+      "ga": 27,
+      "gd": 5,
+      "form": "LLWWL"
     },
     {
       "rank": 7,
       "name": "横浜Ｆ・マリノス",
-      "points": 26,
-      "played": 16,
+      "points": 27,
+      "played": 17,
       "won": 6,
-      "drawn": 8,
+      "drawn": 9,
       "lost": 2,
-      "gf": 25,
-      "ga": 18,
+      "gf": 26,
+      "ga": 19,
       "gd": 7,
-      "form": "DWDDW"
+      "form": "WDDWD"
     },
     {
       "rank": 8,
@@ -148,18 +148,31 @@
     {
       "rank": 12,
       "name": "名古屋グランパス",
-      "points": 18,
-      "played": 16,
-      "won": 5,
+      "points": 21,
+      "played": 17,
+      "won": 6,
       "drawn": 3,
       "lost": 8,
-      "gf": 17,
+      "gf": 18,
       "ga": 24,
-      "gd": -7,
-      "form": "DLLDW"
+      "gd": -6,
+      "form": "LLDWW"
     },
     {
       "rank": 13,
+      "name": "水戸ホーリーホック",
+      "points": 18,
+      "played": 17,
+      "won": 5,
+      "drawn": 3,
+      "lost": 9,
+      "gf": 16,
+      "ga": 27,
+      "gd": -11,
+      "form": "LLWWW"
+    },
+    {
+      "rank": 14,
       "name": "清水エスパルス",
       "points": 18,
       "played": 17,
@@ -172,7 +185,7 @@
       "form": "LLDLW"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "セレッソ大阪",
       "points": 18,
       "played": 17,
@@ -185,7 +198,7 @@
       "form": "LWLDL"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "ジェフユナイテッド千葉",
       "points": 16,
       "played": 17,
@@ -198,69 +211,56 @@
       "form": "WWWLL"
     },
     {
-      "rank": 16,
-      "name": "東京ヴェルディ",
+      "rank": 17,
+      "name": "ガンバ大阪",
       "points": 15,
       "played": 16,
       "won": 3,
       "drawn": 6,
       "lost": 7,
-      "gf": 12,
-      "ga": 23,
-      "gd": -11,
-      "form": "WWWDL"
-    },
-    {
-      "rank": 17,
-      "name": "水戸ホーリーホック",
-      "points": 15,
-      "played": 16,
-      "won": 4,
-      "drawn": 3,
-      "lost": 9,
-      "gf": 15,
-      "ga": 27,
-      "gd": -12,
-      "form": "LLLWW"
+      "gf": 18,
+      "ga": 26,
+      "gd": -8,
+      "form": "DDLLW"
     },
     {
       "rank": 18,
-      "name": "Ｖ・ファーレン長崎",
-      "points": 14,
-      "played": 16,
+      "name": "東京ヴェルディ",
+      "points": 15,
+      "played": 17,
       "won": 3,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 8,
-      "gf": 18,
-      "ga": 24,
-      "gd": -6,
-      "form": "LLDDL"
+      "gf": 13,
+      "ga": 27,
+      "gd": -14,
+      "form": "WWDLL"
     },
     {
       "rank": 19,
-      "name": "ガンバ大阪",
-      "points": 12,
-      "played": 15,
-      "won": 2,
-      "drawn": 6,
-      "lost": 7,
-      "gf": 16,
+      "name": "Ｖ・ファーレン長崎",
+      "points": 14,
+      "played": 17,
+      "won": 3,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 18,
       "ga": 25,
-      "gd": -9,
-      "form": "WDDLL"
+      "gd": -7,
+      "form": "LDDLL"
     },
     {
       "rank": 20,
       "name": "アビスパ福岡",
       "points": 8,
-      "played": 16,
+      "played": 17,
       "won": 2,
       "drawn": 2,
-      "lost": 12,
+      "lost": 13,
       "gf": 15,
-      "ga": 28,
-      "gd": -13,
-      "form": "LLDLL"
+      "ga": 29,
+      "gd": -14,
+      "form": "LDLLL"
     }
   ]
 }
