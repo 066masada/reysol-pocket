@@ -5,15 +5,15 @@
     {
       "rank": 1,
       "name": "ＦＣ東京",
-      "points": 38,
-      "played": 17,
-      "won": 11,
+      "points": 41,
+      "played": 18,
+      "won": 12,
       "drawn": 5,
       "lost": 1,
-      "gf": 39,
+      "gf": 40,
       "ga": 11,
-      "gd": 28,
-      "form": "WWWDD"
+      "gd": 29,
+      "form": "WWDDW"
     },
     {
       "rank": 2,
@@ -71,14 +71,14 @@
       "rank": 6,
       "name": "川崎フロンターレ",
       "points": 28,
-      "played": 17,
+      "played": 18,
       "won": 8,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "gf": 32,
-      "ga": 27,
-      "gd": 5,
-      "form": "LLWWL"
+      "ga": 28,
+      "gd": 4,
+      "form": "LWWLL"
     },
     {
       "rank": 7,
