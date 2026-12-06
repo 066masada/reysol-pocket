@@ -1262,7 +1262,7 @@
     },
     {
       "asOf": "第18節終了時点",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "table": [
         {
           "rank": 1,
@@ -1273,38 +1273,38 @@
         {
           "rank": 2,
           "name": "柏レイソル",
-          "points": 34,
-          "played": 16
+          "points": 37,
+          "played": 17
         },
         {
           "rank": 3,
           "name": "ＦＣ町田ゼルビア",
-          "points": 33,
-          "played": 16
+          "points": 34,
+          "played": 17
         },
         {
           "rank": 4,
-          "name": "サンフレッチェ広島",
-          "points": 32,
+          "name": "ヴィッセル神戸",
+          "points": 33,
           "played": 17
         },
         {
           "rank": 5,
-          "name": "ヴィッセル神戸",
-          "points": 30,
-          "played": 16
+          "name": "サンフレッチェ広島",
+          "points": 32,
+          "played": 18
         },
         {
           "rank": 6,
-          "name": "川崎フロンターレ",
+          "name": "横浜Ｆ・マリノス",
           "points": 28,
           "played": 18
         },
         {
           "rank": 7,
-          "name": "横浜Ｆ・マリノス",
-          "points": 27,
-          "played": 17
+          "name": "川崎フロンターレ",
+          "points": 28,
+          "played": 18
         },
         {
           "rank": 8,
@@ -1315,8 +1315,8 @@
         {
           "rank": 9,
           "name": "ファジアーノ岡山",
-          "points": 24,
-          "played": 17
+          "points": 25,
+          "played": 18
         },
         {
           "rank": 10,
@@ -1368,21 +1368,21 @@
         },
         {
           "rank": 18,
+          "name": "ガンバ大阪",
+          "points": 16,
+          "played": 17
+        },
+        {
+          "rank": 19,
           "name": "Ｖ・ファーレン長崎",
           "points": 15,
           "played": 18
         },
         {
-          "rank": 19,
-          "name": "ガンバ大阪",
-          "points": 15,
-          "played": 16
-        },
-        {
           "rank": 20,
           "name": "アビスパ福岡",
           "points": 8,
-          "played": 17
+          "played": 18
         }
       ]
     }
