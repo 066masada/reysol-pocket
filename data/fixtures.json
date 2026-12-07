@@ -651,8 +651,8 @@
         "opponent": []
       },
       "goalsScore": "1-0",
-      "goalsParser": 2,
-      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1206.php"
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1206.php",
+      "goalsParser": 2
     },
     {
       "competition": "j1",
