@@ -1228,8 +1228,31 @@
       "kickoffAt": "2026-12-09T19:00:00+09:00",
       "timeTBD": false,
       "dateLabel": null,
-      "status": "scheduled",
-      "score": null
+      "status": "ft",
+      "score": {
+        "reysol": 3,
+        "opponent": 0
+      },
+      "goals": {
+        "reysol": [
+          {
+            "minute": 52,
+            "player": "山内 日向汰"
+          },
+          {
+            "minute": 62,
+            "player": "細谷 真大"
+          },
+          {
+            "minute": 67,
+            "player": "弓場 堅真"
+          }
+        ],
+        "opponent": []
+      },
+      "goalsScore": "3-0",
+      "goalsParser": 2,
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1209.php"
     },
     {
       "competition": "acle",
