@@ -1251,8 +1251,8 @@
         "opponent": []
       },
       "goalsScore": "3-0",
-      "goalsParser": 2,
-      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1209.php"
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1209.php",
+      "goalsParser": 2
     },
     {
       "competition": "acle",
