@@ -1262,7 +1262,7 @@
     },
     {
       "asOf": "第18節終了時点",
-      "date": "2026-12-06",
+      "date": "2026-12-12",
       "table": [
         {
           "rank": 1,
@@ -1272,21 +1272,21 @@
         },
         {
           "rank": 2,
-          "name": "柏レイソル",
+          "name": "ＦＣ町田ゼルビア",
           "points": 37,
-          "played": 17
+          "played": 18
         },
         {
           "rank": 3,
-          "name": "ＦＣ町田ゼルビア",
-          "points": 34,
+          "name": "柏レイソル",
+          "points": 37,
           "played": 17
         },
         {
           "rank": 4,
           "name": "ヴィッセル神戸",
           "points": 33,
-          "played": 17
+          "played": 18
         },
         {
           "rank": 5,
@@ -1338,39 +1338,39 @@
         },
         {
           "rank": 13,
-          "name": "ジェフユナイテッド千葉",
-          "points": 19,
-          "played": 18
+          "name": "清水エスパルス",
+          "points": 22,
+          "played": 19
         },
         {
           "rank": 14,
-          "name": "水戸ホーリーホック",
+          "name": "ガンバ大阪",
           "points": 19,
           "played": 18
         },
         {
           "rank": 15,
-          "name": "清水エスパルス",
+          "name": "ジェフユナイテッド千葉",
           "points": 19,
           "played": 18
         },
         {
           "rank": 16,
-          "name": "セレッソ大阪",
+          "name": "水戸ホーリーホック",
           "points": 19,
           "played": 18
         },
         {
           "rank": 17,
-          "name": "東京ヴェルディ",
-          "points": 18,
-          "played": 18
+          "name": "セレッソ大阪",
+          "points": 19,
+          "played": 19
         },
         {
           "rank": 18,
-          "name": "ガンバ大阪",
-          "points": 16,
-          "played": 17
+          "name": "東京ヴェルディ",
+          "points": 18,
+          "played": 19
         },
         {
           "rank": 19,
