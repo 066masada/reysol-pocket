@@ -26,7 +26,7 @@
       "gf": 37,
       "ga": 13,
       "gd": 24,
-      "form": "DDDWD"
+      "form": "DDWDW"
     },
     {
       "rank": 3,
@@ -52,7 +52,7 @@
       "gf": 30,
       "ga": 20,
       "gd": 10,
-      "form": "WDLWW"
+      "form": "DLWWL"
     },
     {
       "rank": 5,
@@ -169,7 +169,7 @@
       "gf": 17,
       "ga": 30,
       "gd": -13,
-      "form": "LDLWD"
+      "form": "DLWDW"
     },
     {
       "rank": 14,
@@ -182,7 +182,7 @@
       "gf": 19,
       "ga": 26,
       "gd": -7,
-      "form": "DLLWD"
+      "form": "LLWDW"
     },
     {
       "rank": 15,
@@ -221,7 +221,7 @@
       "gf": 21,
       "ga": 37,
       "gd": -16,
-      "form": "WLDLD"
+      "form": "LDLDL"
     },
     {
       "rank": 18,
@@ -234,7 +234,7 @@
       "gf": 14,
       "ga": 28,
       "gd": -14,
-      "form": "WDLLW"
+      "form": "DLLWL"
     },
     {
       "rank": 19,
