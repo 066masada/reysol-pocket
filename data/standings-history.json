@@ -1388,7 +1388,7 @@
     },
     {
       "asOf": "第19節終了時点",
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "table": [
         {
           "rank": 1,
@@ -1400,13 +1400,13 @@
           "rank": 2,
           "name": "柏レイソル",
           "points": 38,
-          "played": 18
+          "played": 19
         },
         {
           "rank": 3,
           "name": "ＦＣ町田ゼルビア",
           "points": 37,
-          "played": 18
+          "played": 19
         },
         {
           "rank": 4,
@@ -1434,15 +1434,15 @@
         },
         {
           "rank": 8,
-          "name": "ファジアーノ岡山",
-          "points": 26,
+          "name": "鹿島アントラーズ",
+          "points": 28,
           "played": 19
         },
         {
           "rank": 9,
-          "name": "鹿島アントラーズ",
-          "points": 25,
-          "played": 18
+          "name": "ファジアーノ岡山",
+          "points": 26,
+          "played": 19
         },
         {
           "rank": 10,
@@ -1464,27 +1464,27 @@
         },
         {
           "rank": 13,
-          "name": "ジェフユナイテッド千葉",
+          "name": "ガンバ大阪",
           "points": 22,
           "played": 19
         },
         {
           "rank": 14,
-          "name": "清水エスパルス",
+          "name": "ジェフユナイテッド千葉",
           "points": 22,
           "played": 19
         },
         {
           "rank": 15,
-          "name": "水戸ホーリーホック",
-          "points": 20,
+          "name": "清水エスパルス",
+          "points": 22,
           "played": 19
         },
         {
           "rank": 16,
-          "name": "ガンバ大阪",
-          "points": 19,
-          "played": 18
+          "name": "水戸ホーリーホック",
+          "points": 20,
+          "played": 19
         },
         {
           "rank": 17,

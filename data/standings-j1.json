@@ -19,27 +19,27 @@
       "rank": 2,
       "name": "柏レイソル",
       "points": 38,
-      "played": 18,
+      "played": 19,
       "won": 12,
       "drawn": 2,
-      "lost": 4,
+      "lost": 5,
       "gf": 35,
-      "ga": 22,
-      "gd": 13,
-      "form": "WLWWD"
+      "ga": 23,
+      "gd": 12,
+      "form": "LWWDL"
     },
     {
       "rank": 3,
       "name": "ＦＣ町田ゼルビア",
       "points": 37,
-      "played": 18,
+      "played": 19,
       "won": 10,
       "drawn": 7,
-      "lost": 1,
+      "lost": 2,
       "gf": 37,
-      "ga": 13,
-      "gd": 24,
-      "form": "DDWDW"
+      "ga": 14,
+      "gd": 23,
+      "form": "DWDWL"
     },
     {
       "rank": 4,
@@ -95,6 +95,19 @@
     },
     {
       "rank": 8,
+      "name": "鹿島アントラーズ",
+      "points": 28,
+      "played": 19,
+      "won": 8,
+      "drawn": 4,
+      "lost": 7,
+      "gf": 35,
+      "ga": 32,
+      "gd": 3,
+      "form": "DDLLW"
+    },
+    {
+      "rank": 9,
       "name": "ファジアーノ岡山",
       "points": 26,
       "played": 19,
@@ -105,19 +118,6 @@
       "ga": 24,
       "gd": -3,
       "form": "WWDDD"
-    },
-    {
-      "rank": 9,
-      "name": "鹿島アントラーズ",
-      "points": 25,
-      "played": 18,
-      "won": 7,
-      "drawn": 4,
-      "lost": 7,
-      "gf": 34,
-      "ga": 32,
-      "gd": 2,
-      "form": "LDDLL"
     },
     {
       "rank": 10,
@@ -160,6 +160,19 @@
     },
     {
       "rank": 13,
+      "name": "ガンバ大阪",
+      "points": 22,
+      "played": 19,
+      "won": 5,
+      "drawn": 7,
+      "lost": 7,
+      "gf": 20,
+      "ga": 26,
+      "gd": -6,
+      "form": "LWDWW"
+    },
+    {
+      "rank": 14,
       "name": "ジェフユナイテッド千葉",
       "points": 22,
       "played": 19,
@@ -172,7 +185,7 @@
       "form": "WLLWW"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "清水エスパルス",
       "points": 22,
       "played": 19,
@@ -185,7 +198,7 @@
       "form": "DLWDW"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "水戸ホーリーホック",
       "points": 20,
       "played": 19,
@@ -196,19 +209,6 @@
       "ga": 29,
       "gd": -11,
       "form": "WWWDD"
-    },
-    {
-      "rank": 16,
-      "name": "ガンバ大阪",
-      "points": 19,
-      "played": 18,
-      "won": 4,
-      "drawn": 7,
-      "lost": 7,
-      "gf": 19,
-      "ga": 26,
-      "gd": -7,
-      "form": "LLWDW"
     },
     {
       "rank": 17,
