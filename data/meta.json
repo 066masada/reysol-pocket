@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T15:50:34.474Z",
+  "updatedAt": "2026-12-19T19:46:06.953Z",
   "fixturesOk": true,
   "standingsOk": true,
-  "acleOk": false,
+  "acleOk": true,
   "ticketsOk": true,
   "ticketsCheckedAt": "2026-12-19T15:50:34.474Z",
-  "previousUpdatedAt": "2026-12-19T10:40:50.281Z"
+  "previousUpdatedAt": "2026-12-19T15:50:34.474Z"
 }
