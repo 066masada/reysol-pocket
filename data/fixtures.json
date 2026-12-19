@@ -718,8 +718,36 @@
       "kickoffAt": "2026-12-19T16:00:00+09:00",
       "timeTBD": false,
       "dateLabel": null,
-      "status": "scheduled",
-      "score": null
+      "status": "ft",
+      "score": {
+        "reysol": 0,
+        "opponent": 4
+      },
+      "goals": {
+        "reysol": [],
+        "opponent": [
+          {
+            "minute": 46,
+            "player": "伊藤 達哉"
+          },
+          {
+            "minute": 54,
+            "player": "脇坂 泰斗"
+          },
+          {
+            "minute": 59,
+            "player": "伊藤 達哉"
+          },
+          {
+            "minute": 90,
+            "added": 5,
+            "player": "マルシーニョ"
+          }
+        ]
+      },
+      "goalsScore": "0-4",
+      "goalsParser": 2,
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1219.php"
     },
     {
       "competition": "j1",
