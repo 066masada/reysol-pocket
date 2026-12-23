@@ -1276,6 +1276,52 @@
       "kickoffAt": "2026-12-23T18:30:00+09:00",
       "timeTBD": false,
       "dateLabel": null,
+      "status": "ft",
+      "score": {
+        "reysol": 4,
+        "opponent": 1
+      },
+      "goals": {
+        "reysol": [
+          {
+            "minute": 8,
+            "player": "小泉 佳穂"
+          },
+          {
+            "minute": 15,
+            "player": "山内 日向汰"
+          },
+          {
+            "minute": 25,
+            "player": "藤尾 翔太"
+          },
+          {
+            "minute": 86,
+            "player": "細谷 真大"
+          }
+        ],
+        "opponent": [
+          {
+            "minute": 42,
+            "player": "西村 拓真"
+          }
+        ]
+      },
+      "goalsScore": "4-1",
+      "goalsParser": 2,
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1223.php"
+    },
+    {
+      "competition": "emperor",
+      "round": "準決勝",
+      "home": true,
+      "opponent": "ガンバ大阪",
+      "country": null,
+      "venue": "埼玉",
+      "date": "2026-12-27",
+      "kickoffAt": "2026-12-27T13:10:00+09:00",
+      "timeTBD": false,
+      "dateLabel": null,
       "status": "scheduled",
       "score": null
     },
