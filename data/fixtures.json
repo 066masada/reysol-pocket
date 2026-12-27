@@ -1322,8 +1322,37 @@
       "kickoffAt": "2026-12-27T13:10:00+09:00",
       "timeTBD": false,
       "dateLabel": null,
-      "status": "scheduled",
-      "score": null
+      "status": "ft",
+      "score": {
+        "reysol": 1,
+        "opponent": 3
+      },
+      "goals": {
+        "reysol": [
+          {
+            "minute": 90,
+            "added": 2,
+            "player": "古賀 太陽"
+          }
+        ],
+        "opponent": [
+          {
+            "minute": 29,
+            "player": "デニス ヒュメット"
+          },
+          {
+            "minute": 42,
+            "player": "イッサム ジェバリ"
+          },
+          {
+            "minute": 58,
+            "player": "デニス ヒュメット"
+          }
+        ]
+      },
+      "goalsScore": "1-3",
+      "goalsParser": 2,
+      "resultUrl": "https://www.reysol.co.jp/game/results/202627/1227.php"
     },
     {
       "competition": "acle",
